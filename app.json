@@ -1,0 +1,32 @@
+{
+  "expo": {
+    "name": "Lotus PDF",
+    "slug": "lotus-pdf",
+    "scheme": "lotuspdf",
+    "version": "1.0.0",
+    "orientation": "default",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "dark",
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "app.lotuspdf.mobile"
+    },
+    "android": {
+      "package": "app.lotuspdf.mobile",
+      "adaptiveIcon": {
+        "backgroundColor": "#111217",
+        "foregroundImage": "./assets/android-icon-foreground.png",
+        "backgroundImage": "./assets/android-icon-background.png",
+        "monochromeImage": "./assets/android-icon-monochrome.png"
+      },
+      "predictiveBackGestureEnabled": false
+    },
+    "web": {
+      "favicon": "./assets/favicon.png",
+      "bundler": "metro"
+    },
+    "plugins": [
+      "expo-sharing"
+    ]
+  }
+}
